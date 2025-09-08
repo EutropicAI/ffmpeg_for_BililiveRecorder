@@ -44,7 +44,7 @@ linux中将录播姬作为高优先级启动，避免ffmpeg对录播姬的影响
 2.克隆并进入文件目录
 
 ```bash
-git clone https://github.com/TensoRaws/ffmpeg_for_BililiveRecorder
+git clone https://github.com/EutropicAI/ffmpeg_for_BililiveRecorder
 
 cd ffmpeg_for_BililiveRecorder
 ```
