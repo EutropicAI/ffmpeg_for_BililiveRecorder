@@ -1,4 +1,4 @@
-module github.com/TensoRaws/ffmpeg_for_BililiveRecorder
+module github.com/EutropicAI/ffmpeg_for_BililiveRecorder
 
 go 1.23.4
 

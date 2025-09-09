@@ -5,8 +5,8 @@ import (
 	"path"
 	"strconv"
 
-	"github.com/TensoRaws/ffmpeg_for_BililiveRecorder/ffmpegrunner"
-	"github.com/TensoRaws/ffmpeg_for_BililiveRecorder/webhook"
+	"github.com/EutropicAI/ffmpeg_for_BililiveRecorder/ffmpegrunner"
+	"github.com/EutropicAI/ffmpeg_for_BililiveRecorder/webhook"
 	"github.com/sirupsen/logrus"
 )
 
